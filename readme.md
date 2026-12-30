@@ -422,7 +422,7 @@ Many features and improvements from this fork were carried over and/or enhanced 
 4. Client glow will not show on deathrun maps (SHADoW)
 5. Restored ability to Mantreads stomp players as a boss (SHADoW)
 
-## **1.11 - February 6, 2015 (Initial split from FF2 v1.10.3**
+## **1.11 - February 6, 2015 (Initial split from FF2 v1.10.3)**
 
 1. Overhauled queue points system: 10 pts + Pts scored. Minimum damage required is 1 for base points (SHADoW)
 2. Basic HP formula increased from ((460+n)\*n)^1.075 to ((760.8+n)\*n)^1.04 for stock bosses (SHADoW)
