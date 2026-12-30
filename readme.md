@@ -5,6 +5,8 @@ Used exclusively on Big Bang Gamers Freak Fortress 2 servers, and a few partner 
 This serves as an archive documenting the changes done when this was forked from 1.10.3, while integrating bugfixes and improvements that were introduced in later public releases through 1.10.14
 In terms of updates from the main build, 1.49 was identical to 1.10.12, although a later build included the updates from 1.10.13 and 1.10.14, while retaining the same version number.
 
+For the latest Freak Fortress 2, head on over to the [FF2 Rewrite](https://github.com/Batfoxkid/Freak-Fortress-2-Rewrite) page, a rewrite of Freak Fortress 2 by BatFoxKid.
+Many features from this fork were carried over and/or improved for the rewrite
 
 ## **1.49 - August 27, 2016**
 
