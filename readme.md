@@ -3,12 +3,12 @@ Former fork of Freak Fortress 2 1.10.x that had all of the updates from the main
 Used exclusively on Big Bang Gamers Freak Fortress 2 servers, and a few partner communities until BBG's shutdown in November 17, 2016.
 
 This serves as an archive documenting the changes done when this was forked from 1.10.3, while integrating bugfixes and improvements that were introduced in later public releases through 1.10.14
-Functionally, 1.49 was identical to 1.10.14
+In terms of updates from the main build, 1.49 was identical to 1.10.12, although a later build included the updates from 1.10.13 and 1.10.14, while retaining the same version number.
 
 
 ## **1.49 - August 27, 2016**
 
-1\. [Source Code] Source code is now a modular design (SHADoW)
+1. [Source Code] Source code is now a modular design (SHADoW)
 
 ## **1.48 - August 18, 2016**
 
@@ -419,7 +419,7 @@ Functionally, 1.49 was identical to 1.10.14
 4. Client glow will not show on deathrun maps (SHADoW)
 5. Restored ability to Mantreads stomp players as a boss (SHADoW)
 
-## **1.11 - February 6, 2015**
+## **1.11 - February 6, 2015 (Initial split from FF2 v1.10.3**
 
 1. Overhauled queue points system: 10 pts + Pts scored. Minimum damage required is 1 for base points (SHADoW)
 2. Basic HP formula increased from ((460+n)\*n)^1.075 to ((760.8+n)\*n)^1.04 for stock bosses (SHADoW)
